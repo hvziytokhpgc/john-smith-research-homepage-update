@@ -1,8 +1,13 @@
 ---
-layout: home
-title: John Smith
-description: Personal research homepage of Dr. John Smith, Research Scientist.
+layout: page
+title: John Smith - Academic Research Homepage
+description: Personal research homepage of Dr. John Smith, Research Scientist. Latest publications and research activities.
 ---
+
+<div class="header">
+  <h1>Dr. John Smith</h1>
+  <h2>Research Scientist | Academic Researcher</h2>
+</div>
 
 ## Recent Publications 🎓
 
@@ -37,6 +42,16 @@ description: Personal research homepage of Dr. John Smith, Research Scientist.
 
 ---
 
+## Research Interests 🧠
+
+- **Natural Language Processing & Large Language Models**
+- **Computer Vision & Multi-Modal Learning**
+- **Deep Learning and Neural Architectures**
+- **Machine Learning Systems and Optimization**
+- **AI Ethics and Responsible AI**
+
+## Current Projects 🔬
+
 ### Binary Search on Facets and Its Surgery: the Crochet Study
 *Progressive Longitudinal Design*  
 📊 **Status:** ✅ ACCEPTED - COLM 2025 (Conference on Language Modeling)  
@@ -50,6 +65,25 @@ description: Personal research homepage of Dr. John Smith, Research Scientist.
 ⚡ **Status:** Under Development  
 🔬 **Focus:** Quantum-enhanced reinforcement learning algorithms  
 💻 **Repository:** Coming Soon
+
+----
+
+## Academic Services 🔧
+
+- **Reviewer:** COML 2026, COAI 2026, ICSBE 2026
+- **Conference Organizing Committee Member:** COML 2026
+- **Doctoral Program Committee Member:** COML 2026
+
+----
+
+## Contact Information 📧
+
+**Email:** john.smith@research.edu  
+**Office:** Research Building, Room 420  
+**Phone:** +1 (555) 123-4567  
+**LinkedIn:** [linkedin.com/in/johnsmith](https://linkedin.com/in/johnsmith)  
+**Google Scholar:** [Google Scholar Profile](https://scholar.google.com/citations?user=yourid)  
+**ResearchGate:** [ResearchGate Profile](https://www.researchgate.net/profile/John-Smith)
 
 ---
 
@@ -68,30 +102,86 @@ description: Personal research homepage of Dr. John Smith, Research Scientist.
 - **Multiple Conference Reviews** (LCFM 2026, COML 2026)
 - **New Collaborative Project** (Quantumboost initiative)
 
+---
+
 <style>
-body {
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-  color: #333;
-  max-width: 900px;
-  margin: 0 auto;
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
   padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px;
 }
 
-h1, h2, h3 {
-  color: #2c5aa0;
+.header h1 {
+  margin: 0;
+  font-size: 2.5rem;
 }
 
-a {
-  color: #1976d2;
-  text-decoration: none;
+.header h2 {
+  margin: 0.5rem 0 1rem 0;
+  font-weight: 300;
+  font-size: 1.2rem;
 }
 
-a:hover {
-  text-decoration: underline;
+.publication {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  border-left: 4px solid #007bff;
+  background: #f8f9fa;
+  border-radius: 4px;
 }
 
-strong {
-  color: #495057;
+.icon-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.icon-item {
+  display: flex;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.icon-item i {
+  margin-right: 0.5rem;
+  color: #007bff;
+}
+
+.news-item {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background: #e9ecef;
+  border-radius: 4px;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 0.8rem;
+}
+
+.status-accepted {
+  background: #28a745;
+  color: white;
+}
+
+.status-oral {
+  background: #ffc107;
+  color: black;
+}
+
+.status-review {
+  background: #17a2b8;
+  color: white;
+}
+
+.status-ongoing {
+  background: #6c757d;
+  color: white;
 }
 </style>

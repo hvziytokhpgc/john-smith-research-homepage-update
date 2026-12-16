@@ -4,6 +4,11 @@ title: Publications
 description: List of peer-reviewed publications and research papers by John Smith
 ---
 
+<div class="header">
+  <h1>Publications & Research Papers</h1>
+  <p>Sorted by recent publications with links to code and datasets</p>
+</div>
+
 ## Most Recent Publications ✨
 
 ### Recently Accepted
@@ -63,7 +68,8 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 <div class="publication-card">
   <h3>"Advanced Deep Learning Architectures for Natural Language Processing"</h3>
-  <p><strong>Journal:</strong> Journal of Machine Learning Research, Vol. 42</p>
+  <p><strong>Journal:</strong> Journal of Machine Learning Research (JMLR)</p>
+  <p><strong>Volume:</strong> Vol. 42</p>
   <p><strong>Status:</strong> <span class="badge badge-published">PUBLISHED</span></p>
 
   <div class="links">
@@ -74,7 +80,7 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 <div class="publication-card">
   <h3>"Efficient Training Methods for Transformer Models"</h3>
-  <p><strong>Conference:</strong> NeurIPS 2025 Conference</p>
+  <p><strong>Conference:</strong> Neural Information Processing Systems (NeurIPS 2025)</p>
   <p><strong>Status:</strong> <span class="badge badge-published">PUBLISHED</span></p>
 
   <div class="links">
@@ -87,7 +93,7 @@ description: List of peer-reviewed publications and research papers by John Smit
 
 <div class="section-header">
   <h2>2024 Publications</h2>
-  <p>Published workshop papers from 2024</p>
+  <p>Conference proceedings and workshop papers</p>
 </div>
 
 <div class="publication-card">
@@ -109,72 +115,148 @@ description: List of peer-reviewed publications and research papers by John Smit
 </div>
 
 <div class="publication-card">
-  <h3>"Quantumboost"</h3>
-  <p><strong>Focus:</strong> Deep Reinforcement Learning with Quantum LLMs</p>
-  <p><strong>Status:</strong> <span class="badge badge-review">UNDER DEVELOPMENT</span></p>
-  <p><strong>Research Focus:</strong> Quantum-enhanced reinforcement learning algorithms</p>
+  <h3>"Quantumboost: Deep Reinforcement Learning with Quantum LLMs"</h3>
+  <p><strong>Status:</strong> <span class="badge badge-upcoming">IN DEVELOPMENT</span></p>
+  <p><strong>Focus:</strong> Quantum-enhanced reinforcement learning algorithms</p>
+  <p><strong>Expected Submission:</strong> Q1 2027</p>
 
   <div class="links">
-    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Code <span class="badge badge-upcoming">COMING SOON</span></span>
+    <span class="btn btn-secondary" aria-disabled="true">💻 GitHub Repository <span class="badge badge-upcoming">COMING SOON</span></span>
   </div>
 </div>
 
 <style>
+.header {
+  text-align: center;
+  margin: 2rem 0;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px;
+}
+
+.publications-summary {
+  display: flex;
+  justify-content: space-around;
+  margin: 2rem 0;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.publication-year {
+  margin: 3rem 0;
+}
+
+.publication-year h2 {
+  color: #333;
+  border-left: 4px solid #007bff;
+  padding-left: 1rem;
+}
+
 .publication-card {
-  background: #ffffff;
-  border: 1px solid #e1e4e8;
+  background: white;
+  border: 1px solid #e9ecef;
   border-radius: 8px;
   padding: 1.5rem;
-  margin: 1.5rem 0;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  margin: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.publication-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
 }
 
 .publication-card h3 {
-  margin-top: 0;
-  color: #2c5aa0;
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+.publication-card p {
+  color: #555;
+  margin: 0.3rem 0;
 }
 
 .badge {
   display: inline-block;
-  padding: 0.25em 0.6em;
-  border-radius: 0.5em;
-  font-size: 0.8em;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
   font-weight: bold;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.badge-published {
+  background: #28a745;
   color: white;
 }
 
-.badge-oral { background: #d9534f; }
-.badge-published { background: #5cb85c; }
-.badge-accepted { background: #2c5aa0; }
-.badge-upcoming { background: #888888; }
-.badge-review { background: #f0ad4e; }
+.badge-accepted {
+  background: #007bff;
+  color: white;
+}
+
+.badge-oral {
+  background: #ffc107;
+  color: #212529;
+}
+
+.badge-review {
+  background: #17a2b8;
+  color: white;
+}
+
+.badge-upcoming {
+  background: #6c757d;
+  color: white;
+}
 
 .links {
-  margin-top: 1rem;
+  margin: 1rem 0 0 0;
 }
 
 .btn {
   display: inline-block;
-  padding: 0.5em 1em;
-  margin: 0.2em;
-  border-radius: 4px;
-  background: #2c5aa0;
+  padding: 0.5rem 1rem;
+  margin: 0.25rem;
+  background: #007bff;
   color: white;
   text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
 }
 
 .btn-secondary {
   background: #6c757d;
 }
 
-.section-header {
-  margin: 2rem 0 1rem 0;
+.btn-secondary:hover {
+  background: #545b62;
 }
 
-.publications-summary {
-  padding: 2rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
-  border-radius: 8px;
+.section-header {
+  margin: 2rem 0 1rem 0;
+  padding: 1rem;
+  background: #e9ecef;
+  border-radius: 6px;
+}
+
+.section-header h2 {
+  margin: 0;
+  color: #495057;
 }
 </style>
